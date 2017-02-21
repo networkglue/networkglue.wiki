@@ -1,1 +1,1 @@
-Welcome to the networkglue wiki!
+Some information on your right ->
