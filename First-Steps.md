@@ -1,0 +1,6 @@
+# First Steps with Network Glue
+After the configuration of PostgreSQL credentials (optional but recommended), start either Morbo or Hypnotoad to start Network Glue. The command output will display the port to be used. On first launch, Network Glue will ask to create a local user. At this point, the local user has "full" "privileges" (Full in the sense that there's not much to configure and Privileges because there aren't any roles *yet*). More granular support will be added later. 
+
+Local users can be added through the Accounts panel. Use the **Data** menu to add or remove accounts. Use the same approach for account groups. To perform an initial import, use the **Settings** menu and use the **Data Sources** option. 
+
+At this point, only Cisco ACS imports are supported. Pressing the **Synchronize** button in the Cisco ACS Data Source, will perform a 2-way synchronization of both Accounts and Account Groups. As this software is still in early stages of development, it is **NOT** recommended to run this on a live environment. Any changes afterwards to the User Accounts can be synchronized on-demand or by using the included background process `sync.pl`. Use `cron` to run this every few minutes. The synchronization process tries to be as smart as possible about accessing and writing to the remote systems.
